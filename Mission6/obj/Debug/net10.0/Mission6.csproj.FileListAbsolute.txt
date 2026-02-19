@@ -212,3 +212,4 @@
 /Users/augusto.freire/CS Projects/IS 413/RiderProjects/Mission6/Mission6/bin/Debug/net10.0/runtimes/win-x64/native/e_sqlite3.dll
 /Users/augusto.freire/CS Projects/IS 413/RiderProjects/Mission6/Mission6/bin/Debug/net10.0/runtimes/win-x86/native/e_sqlite3.dll
 /Users/augusto.freire/CS Projects/IS 413/RiderProjects/Mission6/Mission6/obj/Debug/net10.0/Mission6.csproj.Up2Date
+/Users/augusto.freire/CS Projects/IS 413/RiderProjects/Mission6/Mission6/obj/Debug/net10.0/Mission6.sourcelink.json
